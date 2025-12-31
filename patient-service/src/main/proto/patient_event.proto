@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package patient.events;
+option java_multiple_files = true;
+
+message PatientEvent {
+  string patientId = 1;
+  string name = 2;
+  string email = 3;
+  string event_type = 4;
+}
+
+message AppointmentEvent {
+  string appointmentId = 1;
+  string patientId = 2;
+  string doctorName = 3;
+  string appointmentTime = 4;
+  string status = 5;
+  string eventType = 6;
+}
